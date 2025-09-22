@@ -29,6 +29,6 @@ SELECT
 FROM ranked_sales
 WHERE sales_rank = 1;
 
--- Optional: Clean up temporary tables
+
 DROP TEMPORARY TABLE product_sales;
 DROP TEMPORARY TABLE ranked_sales;
